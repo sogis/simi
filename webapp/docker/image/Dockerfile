@@ -6,7 +6,7 @@ RUN mkdir /opt/app \
 
 WORKDIR /opt/app
 
-COPY ca-certificates/ /ca-certificates/
+COPY ca-certificates/ /certificates/
 ENV USE_SYSTEM_CA_CERTS=1
 
 COPY tmp/app.jar .
