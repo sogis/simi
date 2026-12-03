@@ -6,8 +6,8 @@ RUN mkdir /opt/app \
 
 WORKDIR /opt/app
 
-COPY ca-certificates/ /usr/local/share/ca-certificates/
-RUN update-ca-certificates
+COPY ca-certificates/ /ca-certificates/
+ENV USE_SYSTEM_CA_CERTS=1
 
 COPY tmp/app.jar .
 COPY uber-jar-logback.xml .
