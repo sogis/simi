@@ -5,6 +5,10 @@ RUN mkdir /opt/app \
 && chmod -R g=u /opt/app
 
 WORKDIR /opt/app
+
+COPY ca-certificates/ /usr/local/share/ca-certificates/
+RUN update-ca-certificates
+
 COPY tmp/app.jar .
 COPY uber-jar-logback.xml .
 
