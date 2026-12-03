@@ -1,8 +1,9 @@
 FROM eclipse-temurin:11
 
 RUN mkdir /opt/app \
-&& chgrp -R 0 /opt/app_home \
-&& chmod -R g=u /opt/app_home
+&& chgrp -R 0 /opt/app \
+&& chmod -R g=u /opt/app
+
 WORKDIR /opt/app
 COPY tmp/app.jar .
 COPY uber-jar-logback.xml .
