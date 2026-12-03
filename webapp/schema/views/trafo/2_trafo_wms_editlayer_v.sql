@@ -12,11 +12,3 @@ CREATE OR REPLACE VIEW simi.trafo_wms_editlayer_v
      JOIN simi.simidata_data_set_view dsv ON tv.tv_id = dsv.id
      JOIN simi.trafo_wms_geotable_v tbl ON tv.tv_id = tbl.tv_id
   WHERE ta.form_qgs IS NOT NULL;
-
-ALTER TABLE simi.trafo_wms_editlayer_v
-    OWNER TO simi_ddl;
-
-GRANT ALL ON TABLE simi.trafo_wms_editlayer_v TO simi_ddl;
-GRANT SELECT ON TABLE simi.trafo_wms_editlayer_v TO simi_read;
-GRANT SELECT ON TABLE simi.trafo_wms_editlayer_v TO simi_write;
-
