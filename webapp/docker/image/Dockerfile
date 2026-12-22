@@ -1,4 +1,4 @@
-FROM eclipse-temurin:11
+FROM eclipse-temurin:25
 
 RUN mkdir /opt/app \
 && chgrp -R 0 /opt/app \
